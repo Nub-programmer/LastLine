@@ -1,0 +1,6 @@
+{
+  "name": "LASTLINE",
+  "description": "Transport-agnostic emergency relay dashboard for crisis communication",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
