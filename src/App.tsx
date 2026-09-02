@@ -272,7 +272,7 @@ export default function App() {
         playHop(3);
       }, 5000);
 
-      // STEP 4: Crypto Handshake Check (T = 7s)
+      // STEP 4: Crypto Handshake Check (T = 7seconds)
       setTimeout(() => {
         addLog('SUCCESS', 'SECURITY', `SECURE INGEST: Cryptographic signature verified at Destination Node. Hash matching: [${hash.substring(0, 16)}...]. No payload manipulation detected.`);
         playBeep(1100, 0.15, 'triangle');
